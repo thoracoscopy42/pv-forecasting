@@ -1,0 +1,8 @@
+{
+  "combo_name": "C3_Active_Lifetime",
+  "features": [
+    "Active Power (kW)",
+    "Lifetime Energy (kWh)"
+  ],
+  "variant": "AR1"
+}
